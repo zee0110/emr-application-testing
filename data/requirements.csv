@@ -1,0 +1,13 @@
+Req ID,Requirement
+REQ-01,Patient registration (PAS): create new patient record
+REQ-02,Patient search by name/MRN/DOB
+REQ-03,Admit / transfer / discharge (ADT) workflow
+REQ-04,Clinical documentation: create & sign progress note
+REQ-05,Medication order entry (CPOE)
+REQ-06,Allergy / adverse reaction recording & alerting
+REQ-07,Pathology/lab order and result view
+REQ-08,Vital signs / observations entry
+REQ-09,Role-based access control (clinician vs admin)
+REQ-10,Audit log of record access
+REQ-11,Print/label patient wristband
+REQ-12,Single sign-on / session security

@@ -1,0 +1,29 @@
+Test ID,Req ID,Objective,Type,Priority,Steps,Expected Result,Status,Linked Bug,Tester
+FT-001,REQ-01,Create patient with valid mandatory fields,Functional,High,1) Enter all mandatory demographics and save  2) Observe,Record created with unique MRN,Pass,,qa03
+FT-002,REQ-01,Create patient missing mandatory field,Negative,High,1) Leave DOB blank and save  2) Observe,Validation error; record not saved,Pass,,qa02
+FT-003,REQ-01,Duplicate patient detection,Functional,Medium,1) Enter existing patient details  2) Observe,System warns of potential duplicate,Pass,,qa01
+FT-004,REQ-02,Search by MRN,Functional,High,1) Enter valid MRN  2) Observe,Correct patient returned,Not Run,,qa02
+FT-005,REQ-02,Search by partial name,Functional,Medium,1) Enter partial surname  2) Observe,Matching list returned,Fail,BUG-003,qa03
+FT-006,REQ-02,Search no match,Negative,Low,1) Enter nonexistent MRN  2) Observe,No results message shown,Pass,,qa01
+FT-007,REQ-03,Admit patient to ward,Functional,High,1) Run admit workflow  2) Observe,Patient shows as admitted to selected ward,Pass,,qa03
+FT-008,REQ-03,Transfer between wards,Functional,Medium,1) Transfer admitted patient  2) Observe,Location updates; history retained,Pass,,qa01
+FT-009,REQ-03,Discharge patient,Functional,High,1) Run discharge  2) Observe,Status discharged; bed released,Fail,BUG-004,qa01
+FT-010,REQ-04,Create and sign progress note,Functional,High,1) Write note and sign  2) Observe,"Note saved, timestamped, attributed",Pass,,qa02
+FT-011,REQ-04,Amend signed note,Functional,Medium,1) Edit a signed note  2) Observe,Amendment tracked with audit trail,Not Run,,qa03
+FT-012,REQ-05,Order standard medication,Functional,Critical,1) Place a med order  2) Observe,Order appears on MAR/worklist,Fail,BUG-007,qa03
+FT-013,REQ-05,Order with dose outside range,Negative,Critical,1) Enter excessive dose  2) Observe,Dose-range warning shown,Pass,,qa02
+FT-014,REQ-05,Drug-drug interaction alert,Functional,Critical,1) Order interacting meds  2) Observe,Interaction alert displayed,Pass,,qa03
+FT-015,REQ-06,Record new allergy,Functional,Critical,1) Add allergy  2) Observe,Allergy saved and visible on banner,Pass,,qa02
+FT-016,REQ-06,Allergy alert on conflicting order,Negative,Critical,1) Order drug matching allergy  2) Observe,Allergy alert blocks/warns,Pass,,qa03
+FT-017,REQ-07,Place lab order,Functional,High,1) Order FBC  2) Observe,Order sent; status pending,Fail,BUG-002,qa01
+FT-018,REQ-07,View returned result,Functional,High,1) Open completed result  2) Observe,Result displayed with reference range,Pass,,qa03
+FT-019,REQ-07,Abnormal result flag,Functional,Medium,1) View out-of-range result  2) Observe,Result flagged abnormal,Pass,,qa02
+FT-020,REQ-08,Enter vital signs,Functional,Medium,1) Record obs set  2) Observe,Obs saved and trended,Pass,,qa01
+FT-021,REQ-08,Early-warning score calc,Functional,High,1) Enter deteriorating obs  2) Observe,Escalation score calculated,Pass,,qa02
+FT-022,REQ-09,Clinician access scope,Functional,High,1) Login as clinician  2) Observe,Clinical screens accessible,Blocked,,qa01
+FT-023,REQ-09,Admin cannot open clinical note,Negative,High,"1) Login as admin, open note  2) Observe",Access denied,Pass,,qa01
+FT-024,REQ-10,Access is audited,Functional,Medium,1) Open a record  2) Observe,Access written to audit log,Pass,,qa03
+FT-025,REQ-10,Audit log immutable to users,Negative,Medium,1) Attempt to edit audit entry  2) Observe,Edit not permitted,Fail,BUG-002,qa01
+FT-026,REQ-11,Print wristband,Functional,Medium,1) Trigger wristband print  2) Observe,Wristband prints with scannable barcode,Pass,,qa03
+FT-027,REQ-12,Session timeout,Negative,High,1) Idle past timeout  2) Observe,Session locks,Fail,BUG-004,qa02
+FT-028,REQ-12,Tap-and-go resume,Functional,High,1) Tap badge  2) Observe,Session resumes for same user,Not Run,,qa03

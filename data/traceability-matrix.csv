@@ -1,0 +1,13 @@
+Req ID,Requirement,# Test Cases,Test Cases,Coverage
+REQ-01,Patient registration (PAS): create new patient record,3,FT-001; FT-002; FT-003,Covered
+REQ-02,Patient search by name/MRN/DOB,3,FT-004; FT-005; FT-006,Covered
+REQ-03,Admit / transfer / discharge (ADT) workflow,3,FT-007; FT-008; FT-009,Covered
+REQ-04,Clinical documentation: create & sign progress note,2,FT-010; FT-011,Covered
+REQ-05,Medication order entry (CPOE),3,FT-012; FT-013; FT-014,Covered
+REQ-06,Allergy / adverse reaction recording & alerting,2,FT-015; FT-016,Covered
+REQ-07,Pathology/lab order and result view,3,FT-017; FT-018; FT-019,Covered
+REQ-08,Vital signs / observations entry,2,FT-020; FT-021,Covered
+REQ-09,Role-based access control (clinician vs admin),2,FT-022; FT-023,Covered
+REQ-10,Audit log of record access,2,FT-024; FT-025,Covered
+REQ-11,Print/label patient wristband,1,FT-026,Covered
+REQ-12,Single sign-on / session security,2,FT-027; FT-028,Covered

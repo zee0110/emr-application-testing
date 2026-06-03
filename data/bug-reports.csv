@@ -1,0 +1,9 @@
+Bug ID,Summary,Req ID,Severity,Status,Steps to Reproduce,Expected,Actual,Raised By
+BUG-001,Dose-range warning not shown for paediatric weight-based dose,REQ-05,Critical,Open,Enter weight-based dose above max,Warning displayed,No warning; order accepted,qa01
+BUG-002,Allergy banner not refreshed after adding allergy,REQ-06,High,In Progress,"Add allergy, return to chart",Banner shows new allergy,Banner stale until reload,qa02
+BUG-003,Discharge releases bed but status stays 'admitted' briefly,REQ-03,Medium,Open,Discharge patient,Status discharged immediately,2-3s lag shows admitted,qa01
+BUG-004,Partial-name search times out on large result set,REQ-02,Medium,Open,Search common surname,Results < 3s,Times out > 10s,qa03
+BUG-005,Abnormal result not flagged for borderline value,REQ-07,Medium,Resolved,View borderline result,Flagged abnormal,Not flagged at boundary,qa02
+BUG-006,Admin role can view clinical note via deep link,REQ-09,High,Open,Open note URL as admin,Access denied,Note rendered,qa01
+BUG-007,Wristband barcode occasionally unscannable,REQ-11,Medium,In Progress,Print 20 wristbands,All scannable,~1 in 20 fails,qa03
+BUG-008,Session does not lock at exact timeout in theatres profile,REQ-12,High,Open,Idle to timeout,Locks at timeout,Locks ~60s late,qa02
